@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chat App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1 id="app-head">💬 Chat App</h1>
+
+  <div class="container" id="messageContainer">
+    <div class="message right">Ojas: Hello how are u</div>
+    <div class="message left">Rahul: hiii me fine</div>
+  </div>
+
+  <div class="send">
+    <form action="#" id="send-container">
+      <input type="text" placeholder="Enter text..." name="messageInp" id="messageInp" autocomplete="off" />
+      <button type="submit" id="btn">Send 🚀</button>
+    </form>
+  </div>
+
+  <script  src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+  <script  src="js/client.js"></script>
+</body>
+</html>
